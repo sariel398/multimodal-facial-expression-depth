@@ -19,4 +19,4 @@ jobs:
           python -m pip install --upgrade pip
           pip install numpy scikit-learn torch opencv-python-headless pillow pytest ruff
       - name: Run unit tests
-        run: pytest -q
+        run: python -m pytest -q
