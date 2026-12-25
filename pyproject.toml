@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-facial-expression-depth"
+version = "1.0.0"
+description = "Multimodal facial expression recognition fusing vision embeddings (CLIP ViT-L/14, SigLIP2 B/16) with 20-D monocular depth features (PyTorch & Apple MLX)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "torch>=2.2",
+  "opencv-python>=4.9",
+  "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+apple = ["mlx>=0.18", "safetensors>=0.4"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

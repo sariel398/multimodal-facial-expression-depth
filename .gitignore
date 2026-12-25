@@ -1,0 +1,30 @@
+# Environnements virtuels & caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Métadonnées macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Secrets & configurations privées
+.env
+.env.*
+kaggle.json
+.kaggle/
+
+# Données, caches & poids volumineux / sous licences tierces
+data/
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.onnx
+artifacts/*.json
+artifacts/*.jpg
+artifacts/*.png
+logs/
