@@ -17,6 +17,6 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install numpy scikit-learn torch opencv-python-headless pillow pytest ruff
+          pip install numpy scikit-learn torch safetensors opencv-python-headless pillow pytest ruff
       - name: Run unit tests
         run: python -m pytest -q
